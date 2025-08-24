@@ -1,0 +1,11 @@
+154.29.87.217:6638:spzaloprxu:spzaloprxu
+50.114.15.188:6173:spzaloprxu:spzaloprxu
+67.227.1.233:6514:spzaloprxu:spzaloprxu
+147.124.198.219:6078:spzaloprxu:spzaloprxu
+107.174.25.138:5592:spzaloprxu:spzaloprxu
+198.46.202.182:5462:spzaloprxu:spzaloprxu
+45.127.250.60:5669:spzaloprxu:spzaloprxu
+173.211.30.10:6444:spzaloprxu:spzaloprxu
+192.241.118.33:8600:spzaloprxu:spzaloprxu
+45.127.248.109:5110:spzaloprxu:spzaloprxu
+147.124.198.113:5972:spzaloprxu:spzaloprxu
